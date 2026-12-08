@@ -1,3 +1,7 @@
+# **Status: Archived**
+
+This project is no longer actively maintained and has been archived as read-only. No further updates, bug fixes, or security patches will be released.
+
 # Agentic Primitives Gateway
 
 ![logo](docs/images/logo.png)
